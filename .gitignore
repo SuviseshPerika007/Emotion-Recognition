@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables / local secrets
+.env
+.env.*
+
+# Dataset files (keep folder placeholder)
+dataset/*
+!dataset/.gitkeep
+
+# Generated models, caches and training outputs
+saved_models/*
+!saved_models/.gitkeep
+
+# Temporary uploads and generated assets (keep folder placeholder)
+assets/*
+!assets/.gitkeep
+
+# Local Streamlit settings
+.streamlit/secrets.toml
+
+# Notebooks checkpoints
+.ipynb_checkpoints/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
